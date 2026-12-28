@@ -15,7 +15,7 @@ Some HUGE thanks to:
 * All the amazing people who worked tirelessly on the different Pokémon disassemblies.
 * The awesome folks who wrote down the various tutorials for Pokecrystal.
 * Vulcandth, for the Pokémon follower code utilized by this hack.
-* Artist [kensuyjin33](https://www.deviantart.com/kensuyjin33) for some beautiful trainers sprites for Ash.
+* Artist [kensuyjin33](https://www.deviantart.com/kensuyjin33) for their beautiful Ash trainer sprite.
 * Artists [LuigiTKO](https://twitter.com/LuigiTKO) and [GuiAbel](https://twitter.com/guiabel/) for their gorgeous GSC-styled Pokémon icons.
 * Red++ v4 for some new overworld tiles.
 * Pokémon AshGray for a few overworld tiles and inspiration.
